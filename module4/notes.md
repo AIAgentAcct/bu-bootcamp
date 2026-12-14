@@ -1,0 +1,1 @@
+I learned a few git commands and how to navigate github.  I also learned how to clone a repository.
